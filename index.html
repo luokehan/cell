@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="细胞工程期末复习 - 涵盖植物细胞工程和动物细胞工程全部知识点，包括组织培养、脱毒技术、单克隆抗体、胚胎工程、克隆技术、干细胞等">
+    <meta name="keywords" content="细胞工程,组织培养,单克隆抗体,胚胎工程,克隆技术,干细胞,植物组织培养,动物细胞培养">
+    <title>CellOS 26 · 细胞工程期末复习 - 全面知识点速查</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['-apple-system', 'BlinkMacSystemFont', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+                    },
+                    colors: {
+                        ios: {
+                            bg: '#000000',
+                            card: '#1c1c1e',
+                            blue: '#0A84FF',
+                            green: '#30D158',
+                            indigo: '#5E5CE6',
+                            orange: '#FF9F0A',
+                            pink: '#FF375F',
+                            purple: '#BF5AF2',
+                            red: '#FF453A',
+                            teal: '#64D2FF',
+                            yellow: '#FFD60A',
+                            gray: '#8E8E93',
+                            glass: 'rgba(28, 28, 30, 0.65)',
+                        }
+                    },
+                    backdropBlur: {
+                        xs: '2px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* iOS 26 Scrollbar Hiding */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        /* Glass Panel Effects */
+        .glass-panel {
+            background: rgba(28, 28, 30, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Vibrant Gradients */
+        .vibrant-gradient-text {
+            background: linear-gradient(135deg, #64D2FF 0%, #BF5AF2 50%, #FF375F 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Smooth Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+        
+        /* Custom Scrollbar for better UX */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: rgba(28, 28, 30, 0.3);
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: rgba(100, 210, 255, 0.3);
+            border-radius: 4px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(100, 210, 255, 0.5);
+        }
+        
+        /* Mark/Highlight Styles */
+        mark {
+            background-color: rgba(255, 214, 10, 0.3);
+            color: white;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+        
+        /* Print Styles */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            .glass-panel {
+                background: white;
+                color: black;
+            }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-black text-white antialiased min-h-screen selection:bg-ios-pink selection:text-white">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
